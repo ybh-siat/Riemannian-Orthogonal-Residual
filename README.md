@@ -1,4 +1,4 @@
-# Riemannian Orthogonal Residual Updates with Radial Forgetting for Deep Neural Networks
+# Riemannian Orthogonal Residual Updates with Radial Forgetting for Deep Neural Networks (AAAI 2027)
 
 [Binghao Ye](https://scholar.google.hk/citations?user=ZQLwkfAAAAAJ), Wenjuan Li, [Bing Li](https://scholar.google.hk/citations?user=tddnkNYAAAAJ), Haifeng Wang, [Dong Liang](https://scholar.google.hk/citations?user=3cAJWoIAAAAJ), and [Kun Shang](https://scholar.google.hk/citations?user=N3ZIPaoAAAAJ)
 
